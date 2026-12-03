@@ -1,0 +1,102 @@
+# LeetCode Daily Problems
+
+A collection of LeetCode problems solved and pushed daily.
+
+This repository documents each solution with the problem number, topic, difficulty, programming language, and implementation status.
+
+## Progress
+
+| Date | Problem | Difficulty | Topics | Language | Solution |
+|------|---------|------------|--------|----------|----------|
+| - | - | - | - | - | - |
+
+Update this table whenever a new problem is solved.
+
+## Repository Structure
+
+```text
+leetcode-problems/
+├── README.md
+├── problems/
+│   └── 0001-two-sum/
+│       ├── README.md
+│       ├── solution.cpp
+│       ├── solution.java
+│       └── solution.py
+└── templates/
+    └── problem-template.md
+```
+
+- `problems/` contains solutions grouped by LeetCode problem number.
+- Folder names use the format `<four-digit-number>-<kebab-case-slug>`.
+- Each problem folder can contain multiple language implementations.
+- `README.md` inside a problem folder contains the explanation and approach.
+- `templates/` contains reusable files for documenting new solutions.
+
+For a repository that may grow to several hundred problems, this structure is easier to browse and search than grouping files by date.
+
+## Problem Folder Template
+
+```text
+problems/<number>-<slug>/
+├── README.md
+├── solution.cpp
+├── solution.java
+└── solution.py
+```
+
+Create implementations only for languages you used. If a problem is solved with a different language later, add another file to the same folder.
+
+### Problem README Template
+
+Use this format in each `problems/<number>-<slug>/README.md` file:
+
+```markdown
+# <Problem Number>. <Problem Title>
+
+- **LeetCode:** <problem link>
+- **Difficulty:** Easy / Medium / Hard
+- **Topics:** Array, Hash Table
+- **Languages:** Python
+- **Solved on:** YYYY-MM-DD
+
+## Problem Summary
+
+Describe the problem in one or two short sentences.
+
+## Approach
+
+Explain the main idea behind the solution.
+
+## Complexity
+
+- **Time:** O(n)
+- **Space:** O(n)
+
+## Solution
+
+Briefly explain the important implementation steps or include a link to the solution file.
+```
+
+## Daily Workflow
+
+1. Create a folder such as `problems/0001-two-sum/`.
+2. Copy the problem README template into that folder.
+3. Add the solution using one or more language files.
+4. Add a row to the progress table in this README.
+5. Commit and push the changes.
+
+```bash
+git checkout -b problem/0001-two-sum
+mkdir -p problems/0001-two-sum
+git add .
+git commit -m "Solve 0001. Two Sum"
+git push -u origin problem/0001-two-sum
+```
+
+## Naming Conventions
+
+- Use lowercase file and folder names.
+- Separate words with hyphens.
+- Prefix problem folders with the padded LeetCode problem number.
+- Keep solution filenames simple: `solution.py`, `solution.cpp`, or `solution.java`.
