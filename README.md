@@ -8,9 +8,13 @@ This repository documents each solution with the problem number, topic, difficul
 
 | Date | Problem | Difficulty | Topics | Language | Solution |
 |------|---------|------------|--------|----------|----------|
-| - | - | - | - | - | - |
+| 2026-12-03 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | JavaScript | [solution.js](problems/0001-two-sum/solution.js) |
+| 2026-12-03 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | JavaScript | [solution.js](problems/0009-palindrome-number/solution.js) |
+| 2026-12-03 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, String | JavaScript | [solution.js](problems/0013-Roman-to-integer/solution.js) |
+| 2026-12-03 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Array, String | JavaScript | [solution.js](problems/0015-longest-common-prefix/solution.js) |
+| 2026-12-03 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack, String | JavaScript | [solution.js](problems/0020-valid-parenthesis/solution.js) |
 
-Update this table whenever a new problem is solved.
+**Total solved:** 5
 
 ## Repository Structure
 
