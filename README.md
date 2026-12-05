@@ -27,9 +27,7 @@ leetcode-problems/
 ├── problems/
 │   └── 0001-two-sum/
 │       ├── README.md
-│       ├── solution.cpp
-│       ├── solution.java
-│       └── solution.py
+│       └── solution.js
 └── templates/
     └── problem-template.md
 ```
@@ -47,12 +45,10 @@ For a repository that may grow to several hundred problems, this structure is ea
 ```text
 problems/<number>-<slug>/
 ├── README.md
-├── solution.cpp
-├── solution.java
-└── solution.py
+└── solution.js
 ```
 
-Create implementations only for languages you used. If a problem is solved with a different language later, add another file to the same folder.
+Add a solution file for each language you use, such as `solution.js`, `solution.py`, or `solution.cpp`. Keep all language implementations for a problem in the same folder.
 
 ### Problem README Template
 
@@ -63,8 +59,8 @@ Use this format in each `problems/<number>-<slug>/README.md` file:
 
 - **LeetCode:** <problem link>
 - **Difficulty:** Easy / Medium / Hard
-- **Topics:** Array, Hash Table
-- **Languages:** Python
+- **Topics:** <topics>
+- **Languages:** <languages>
 - **Solved on:** YYYY-MM-DD
 
 ## Problem Summary
@@ -82,7 +78,7 @@ Explain the main idea behind the solution.
 
 ## Solution
 
-Briefly explain the important implementation steps or include a link to the solution file.
+Briefly explain the important implementation steps or link to the solution file(s).
 ```
 
 ## Daily Workflow
@@ -106,4 +102,4 @@ git push -u origin problem/0001-two-sum
 - Use lowercase file and folder names.
 - Separate words with hyphens.
 - Prefix problem folders with the padded LeetCode problem number.
-- Keep solution filenames simple: `solution.py`, `solution.cpp`, or `solution.java`.
+- Keep solution filenames simple and consistent, such as `solution.js`, `solution.py`, `solution.cpp`, or `solution.java`.
