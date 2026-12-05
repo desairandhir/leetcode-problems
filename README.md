@@ -4,6 +4,12 @@ A collection of LeetCode problems solved and pushed daily.
 
 This repository documents each solution with the problem number, topic, difficulty, programming language, and implementation status.
 
+## Solve-Day Chart
+
+![Donut chart showing solved and missed days](assets/solved-days.svg)
+
+The chart uses the dates in the Progress table above. Each distinct date counts as one solved day, even if multiple problems were solved that day; missing calendar dates between the first and latest entries count as missed days. GitHub Actions regenerates the chart when changes reach `main`, so updates on other branches appear after they are merged. The workflow needs permission to write repository contents, and `main` must allow the Actions bot to push the chart update.
+
 ## Progress
 
 | Date       | Problem                                                                                                                                 | Difficulty | Topics                                | Language   | Solution                                                                                                                                                       |
@@ -24,10 +30,17 @@ This repository documents each solution with the problem number, topic, difficul
 ```text
 leetcode-problems/
 ├── README.md
+├── assets/
+│   └── solved-days.svg
+├── .github/
+│   └── workflows/
+│       └── update-solved-days-chart.yml
 ├── problems/
 │   └── 0001-two-sum/
 │       ├── README.md
 │       └── solution.js
+├── scripts/
+│   └── generate-solved-days-chart.js
 └── templates/
     └── problem-template.md
 ```
