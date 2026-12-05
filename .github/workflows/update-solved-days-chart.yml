@@ -1,0 +1,37 @@
+name: Update solved-days chart
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - assets/solved-days.svg
+
+permissions:
+  contents: write
+
+concurrency:
+  group: solved-days-chart
+  cancel-in-progress: false
+
+jobs:
+  update-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate chart from README dates
+        run: node scripts/generate-solved-days-chart.js
+
+      - name: Commit chart update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/solved-days.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "docs: update solved-days chart"
+          git push origin HEAD:main
