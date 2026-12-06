@@ -12,7 +12,10 @@ function dayIndex(date) {
   }
 
   const timestamp = Date.parse(`${date}T00:00:00.000Z`);
-  if (Number.isNaN(timestamp) || new Date(timestamp).toISOString().slice(0, 10) !== date) {
+  if (
+    Number.isNaN(timestamp) ||
+    new Date(timestamp).toISOString().slice(0, 10) !== date
+  ) {
     throw new Error(`Invalid calendar date in Progress table: ${date}`);
   }
 
