@@ -22,8 +22,9 @@ The chart uses the dates in the Progress table above. Each distinct date counts 
 | 2026-12-03 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)                           | Easy       | Array, Two Pointers                   | JavaScript | [README](problems/0026-remove-duplicates/README.md) / [solution.js](problems/0026-remove-duplicates/solution.js)                                               |
 | 2026-12-04 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-first-occurrence-in-a-string/) | Easy       | Two Pointers, String, String Matching | JavaScript | [README](problems/0028-find-index-of-first-occurrence-in-string/README.md) / [solution.js](problems/0028-find-index-of-first-occurrence-in-string/solution.js) |
 | 2026-12-05 | [58. Length of Last Word](https://leetcode.com/problems/length-of-last-word/)                                                           | Easy       | String                                | JavaScript | [README](problems/0058-length-of-last-word/README.md) / [solution.js](problems/0058-length-of-last-word/solution.js)                                           |
+| 2026-12-06 | [66. Plus One](https://leetcode.com/problems/plus-one/)                                                                                 | Easy       | Array, Math                            | JavaScript | [README](problems/0068-plus-one/README.md) / [solution.js](problems/0068-plus-one/solution.js)                                                                 |
 
-**Total solved:** 8
+**Total solved:** 9
 
 ## Repository Structure
 
