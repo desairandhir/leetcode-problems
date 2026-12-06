@@ -31,6 +31,8 @@ The chart uses the dates in the Progress table above. Each distinct date counts 
 ```text
 leetcode-problems/
 ├── README.md
+├── .githooks/
+│   └── pre-commit
 ├── assets/
 │   └── solved-days.svg
 ├── .github/
@@ -110,6 +112,16 @@ git add .
 git commit -m "Solve 0001. Two Sum"
 git push -u origin problem/0001-two-sum
 ```
+
+### Automatically update the solved-days chart before commits
+
+Enable the repository's pre-commit hook once per clone:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+The hook requires Node.js, regenerates `assets/solved-days.svg` from the dates in the Progress table, and stages the generated chart so it is included in the same commit.
 
 ## Naming Conventions
 

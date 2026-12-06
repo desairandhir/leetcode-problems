@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+node scripts/generate-solved-days-chart.js
+git add assets/solved-days.svg
