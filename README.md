@@ -30,14 +30,18 @@ The chart uses the dates in the Progress table above. Each distinct date counts 
 
 ```text
 leetcode-problems/
+├── .gitignore
 ├── README.md
-├── .githooks/
+├── .husky/
 │   └── pre-commit
 ├── assets/
 │   └── solved-days.svg
 ├── .github/
 │   └── workflows/
 │       └── update-solved-days-chart.yml
+├── eslint.config.js
+├── package-lock.json
+├── package.json
 ├── problems/
 │   └── 0001-two-sum/
 │       ├── README.md
@@ -118,10 +122,10 @@ git push -u origin problem/0001-two-sum
 Enable the repository's pre-commit hook once per clone:
 
 ```bash
-git config core.hooksPath .githooks
+npm install
 ```
 
-The hook requires Node.js, regenerates `assets/solved-days.svg` from the dates in the Progress table, and stages the generated chart so it is included in the same commit.
+Husky installs the Git hook through the `prepare` script during `npm install`. The `.husky/pre-commit` hook runs the `pre-commit` script in `package.json`, which formats and lints staged JavaScript files, regenerates `assets/solved-days.svg` from the dates in the Progress table, and stages the generated chart so it is included in the same commit. Run `npm run format` and `npm run lint` to format and lint all JavaScript files manually.
 
 ## Naming Conventions
 

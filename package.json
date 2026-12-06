@@ -1,0 +1,32 @@
+{
+  "name": "leetcode-problems",
+  "private": true,
+  "scripts": {
+    "prepare": "node node_modules/husky/bin.js",
+    "format": "node node_modules/prettier/bin/prettier.cjs --write eslint.config.js \"problems/**/*.js\" \"scripts/**/*.js\"",
+    "format:check": "node node_modules/prettier/bin/prettier.cjs --check eslint.config.js \"problems/**/*.js\" \"scripts/**/*.js\"",
+    "lint": "node node_modules/eslint/bin/eslint.js eslint.config.js \"problems/**/*.js\" \"scripts/**/*.js\"",
+    "pre-commit": "node node_modules/lint-staged/bin/lint-staged.js && node scripts/generate-solved-days-chart.js && git add assets/solved-days.svg"
+  },
+  "lint-staged": {
+    "eslint.config.js": [
+      "node node_modules/prettier/bin/prettier.cjs --write",
+      "node node_modules/eslint/bin/eslint.js"
+    ],
+    "problems/**/*.js": [
+      "node node_modules/prettier/bin/prettier.cjs --write",
+      "node node_modules/eslint/bin/eslint.js"
+    ],
+    "scripts/**/*.js": [
+      "node node_modules/prettier/bin/prettier.cjs --write",
+      "node node_modules/eslint/bin/eslint.js"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2"
+  }
+}
