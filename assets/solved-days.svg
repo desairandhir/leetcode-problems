@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" viewBox="0 0 360 180" role="img" aria-labelledby="title description">
-  <title id="title">7 solved days and 1 missed day</title>
-  <desc id="description">Problem-solving activity from 2026-11-29 through 2026-12-06, based on the Progress table.</desc>
+  <title id="title">8 solved days and 2 missed days</title>
+  <desc id="description">Problem-solving activity from 2026-11-29 through 2026-12-08, based on the Progress table.</desc>
   <rect width="360" height="180" rx="12" fill="#0d1117"/>
   <circle cx="92" cy="90" r="52" fill="none" stroke="#f85149" stroke-width="20"/>
-  <circle cx="92" cy="90" r="52" fill="none" stroke="#3fb950" stroke-width="20" stroke-dasharray="285.8849314766712 326.7256359733385" transform="rotate(-90 92 90)"/>
-  <text x="92" y="86" text-anchor="middle" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="25" font-weight="700">7</text>
+  <circle cx="92" cy="90" r="52" fill="none" stroke="#3fb950" stroke-width="20" stroke-dasharray="261.38050877867084 326.7256359733385" transform="rotate(-90 92 90)"/>
+  <text x="92" y="86" text-anchor="middle" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="25" font-weight="700">8</text>
   <text x="92" y="108" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">solved days</text>
   <circle cx="185" cy="68" r="5" fill="#3fb950"/>
-  <text x="199" y="73" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">7 solved days</text>
+  <text x="199" y="73" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">8 solved days</text>
   <circle cx="185" cy="101" r="5" fill="#f85149"/>
-  <text x="199" y="106" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">1 missed day</text>
-  <text x="185" y="139" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">2026-11-29 to 2026-12-06</text>
+  <text x="199" y="106" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">2 missed days</text>
+  <text x="185" y="139" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">2026-11-29 to 2026-12-08</text>
 </svg>
